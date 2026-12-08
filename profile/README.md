@@ -13,11 +13,11 @@
 
 |  | الاسم | الدور |
 | --- | --- | --- |
-| <img src="assets/team/11-hossam.jpg" width="72" /> | حسام | مدير إبداعي / كاتب إعلانات |
-| <img src="assets/team/12-karim.jpg" width="72" /> | كريم | مونتير وموشن |
-| <img src="assets/team/13-nour.jpg" width="72" /> | نور | تشغيل إعلانات (ميتا، تيك توك، جوجل) |
-| <img src="assets/team/14-salma.jpg" width="72" /> | سلمى | نتائج وتقارير |
-| <img src="assets/team/15-mona.jpg" width="72" /> | منى | موارد بشرية |
+| <img src="https://github.com/amrosaad707/.github/raw/main/assets/team/11-hossam.jpg" width="72" /> | حسام | مدير إبداعي / كاتب إعلانات |
+| <img src="https://github.com/amrosaad707/.github/raw/main/assets/team/16-karim.jpg" width="72" /> | كريم | مونتير وموشن |
+| <img src="https://github.com/amrosaad707/.github/raw/main/assets/team/18-nour.jpg" width="72" /> | نور | تشغيل إعلانات (ميتا، تيك توك، جوجل) |
+| <img src="https://github.com/amrosaad707/.github/raw/main/assets/team/14-salma.jpg" width="72" /> | سلمى | نتائج وتقارير |
+| <img src="https://github.com/amrosaad707/.github/raw/main/assets/team/15-mona.jpg" width="72" /> | منى | موارد بشرية |
 
 ## الأقسام
 
