@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/amrosaad707/.github/raw/main/assets/logo/6-logo-m1-violet-5bb4cb32.png" width="260" alt="AMROX MULTIMEDIA" /></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/d907b687-67e3-44c2-b3db-950e1401d457" width="260" alt="AMROX MULTIMEDIA" /></p>
 
 # AMROX MULTIMEDIA
 
